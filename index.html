@@ -1,434 +1,289 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>alankarjewellersudaipur</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap"
-      rel="stylesheet"
-    />
-    <!-- Swiper CSS -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
-    />
 
-    <!-- AOS CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>alankarjewellersudaipur</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Lora:wght@400;500;600&display=swap"
+    rel="stylesheet" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 
-    <style>
-      /* Navigation Arrows */
-      .swiper-button-next,
-      .swiper-button-prev {
-        color: #fff; /* Arrow color */
-        background: rgba(0, 0, 0, 0.4); /* Semi-transparent background */
-        width: 40px;
-        height: 40px;
-        border-radius: 50%;
-        transition: all 0.3s ease;
-      }
+  <!-- AOS CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 
-      .swiper-button-next:hover,
-      .swiper-button-prev:hover {
-        background: rgba(0, 0, 0, 0.7);
-      }
+  <style>
+    /* Navigation Arrows */
+    .swiper-button-next,
+    .swiper-button-prev {
+      color: #fff;
+      /* Arrow color */
+      background: rgba(0, 0, 0, 0.4);
+      /* Semi-transparent background */
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      transition: all 0.3s ease;
+    }
 
-      /* Adjust arrow icon size */
-      .swiper-button-next::after,
-      .swiper-button-prev::after {
-        font-size: 24px;
-        font-weight: bold;
-      }
+    .swiper-button-next:hover,
+    .swiper-button-prev:hover {
+      background: rgba(0, 0, 0, 0.7);
+    }
 
-      /* Pagination Dots */
-      .swiper-pagination-bullet {
-        background: #fff; /* Default dot color */
-        opacity: 0.6;
-        transition: all 0.3s ease;
-      }
+    /* Adjust arrow icon size */
+    .swiper-button-next::after,
+    .swiper-button-prev::after {
+      font-size: 24px;
+      font-weight: bold;
+    }
 
-      .swiper-pagination-bullet-active {
-        background: black; /* Active dot color (Tailwind yellow-400) */
-        opacity: 1;
-      }
-    </style>
-  </head>
-  <body>
-    <!-- Header -->
-    <div>
-      <header
-        class="bg-white text-gray-900 relative flex items-center justify-center px-4 md:px-10 py-3 shadow"
-        data-aos="zoom-in"
-        data-aos-delay="100"
-        data-aos-duration="1000"
-      >
-        <!-- Hamburger Icon -->
-        <button
-          id="menu-toggle"
-          class="absolute left-4 top-1/2 -translate-y-1/2 focus:outline-none"
-          aria-label="Open Menu"
-        >
-          <img
-            src="https://cdn-icons-png.flaticon.com/128/6995/6995971.png"
-            alt="menu"
-            class="w-10 h-10"
-            loading="lazy"
-          />
-        </button>
+    /* Pagination Dots */
+    .swiper-pagination-bullet {
+      background: #fff;
+      /* Default dot color */
+      opacity: 0.6;
+      transition: all 0.3s ease;
+    }
 
-        <!-- Centered Logo -->
+    .swiper-pagination-bullet-active {
+      background: #701e3e;
+      /* Active dot color (Tailwind yellow-400) */
+      opacity: 1;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Header -->
+  <div>
+    <header class="bg-white text-gray-900 relative flex items-center justify-center px-4 md:px-10 py-3 shadow"
+      data-aos="zoom-in" data-aos-delay="100" data-aos-duration="1000">
+      <!-- Hamburger Icon -->
+      <button id="menu-toggle" class="absolute left-4 top-1/2 -translate-y-1/2 focus:outline-none "
+        aria-label="Open Menu">
+        <img src="assets/drawer.png" alt="menu" class="w-10 h-10"
+          loading="lazy" />
+      </button>
+
+      <!-- Centered Logo -->
+      <div class="text-2xl font-bold text-[#133235] flex items-center gap-2">
+        <img src="assets/logo.jpg" alt="Logo" class="h-12 md:h-16" />
+      </div>
+    </header>
+
+    <!-- Drawer -->
+    <div id="drawer"
+      class="fixed top-0 left-0 w-1/2 max-w-sm h-full bg-white shadow-lg z-50 transform -translate-x-full transition-transform duration-300 ease-in-out overflow-y-auto drawer-close">
+      <div class="flex justify-between items-center gap-4 px-4 py-4 border-b">
+        <!-- Drawer Logo -->
         <div class="text-2xl font-bold text-[#133235] flex items-center gap-2">
-          <img src="assets/logo.jpg" alt="Logo" class="h-12 md:h-16" />
+          <img src="assets/logo.jpg" alt="Logo" class="h-auto md:h-16" />
         </div>
-      </header>
-
-      <!-- Drawer -->
-      <div
-        id="drawer"
-        class="fixed top-0 left-0 w-1/2 max-w-sm h-full bg-white shadow-lg z-50 transform -translate-x-full transition-transform duration-300 ease-in-out overflow-y-auto drawer-close"
-      >
-        <div class="flex justify-between items-center gap-4 px-4 py-4 border-b">
-          <!-- Drawer Logo -->
-          <div
-            class="text-2xl font-bold text-[#133235] flex items-center gap-2"
-          >
-            <img src="assets/logo.jpg" alt="Logo" class="h-auto md:h-16" />
-          </div>
-          <!-- Close Drawer Button -->
-          <button
-            id="close-drawer"
-            class="text-black rounded text-2xl font-bold"
-            aria-label="Close Menu"
-          >
-            ✕
-          </button>
-        </div>
-
-        <!-- Drawer Navigation Links -->
-        <nav class="flex flex-col gap-4 px-6 py-6 text-black" id="para">
-          <a href="#" onclick="navigateToScheme()">Scheme</a>
-          <a href="#" onclick="navigateToBankDetails()">Bank</a>
-          <a href="#" onclick="navigateToKyc()">KYC</a>
-          <a href="#" onclick="navigateToRate()">Rate</a>
-          <a href="#" onclick="navigateSchemeRecords()">Records</a>
-          <a href="#" onclick="navigateToCustomerCard()">Card</a>
-          <a href="#" onclick="navigateTransactionHistory()">History</a>
-          <a href="#" onclick="navigateToMyOrder()">Order</a>
-          <a href="#" onclick="navigateToUserProfile()">Profile</a>
-          <a href="#" onclick="navigateToDigitalGold()">Gold</a>
-          <!-- <a href="#" onclick="navigateToCatalogues()">Catalogues</a> -->
-          <!-- <a href="#" onclick="navigateToQuickPurchase()">Quick Purchase</a> -->
-          <a href="#" onclick="navigateToPanchang()">Panchang</a>
-          <a href="#" onclick="navigateToSetting()">Settings</a>
-        </nav>
+        <!-- Close Drawer Button -->
+        <button id="close-drawer" class="text-black rounded text-2xl font-bold" aria-label="Close Menu">
+          ✕
+        </button>
       </div>
 
-      <!-- Overlay -->
-      <div
-        id="overlay"
-        class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"
-      ></div>
+      <!-- Drawer Navigation Links -->
+      <nav class="flex flex-col gap-4 px-6 py-6 text-black" id="para">
+        <a href="#" onclick="navigateToScheme()">Scheme</a>
+        <a href="#" onclick="navigateToBankDetails()">Bank</a>
+        <a href="#" onclick="navigateToKyc()">KYC</a>
+        <a href="#" onclick="navigateToRate()">Rate</a>
+        <a href="#" onclick="navigateSchemeRecords()">Records</a>
+        <a href="#" onclick="navigateToCustomerCard()">Card</a>
+        <a href="#" onclick="navigateTransactionHistory()">History</a>
+        <a href="#" onclick="navigateToMyOrder()">Order</a>
+        <a href="#" onclick="navigateToUserProfile()">Profile</a>
+        <a href="#" onclick="navigateToDigitalGold()">Gold</a>
+        <!-- <a href="#" onclick="navigateToCatalogues()">Catalogues</a> -->
+        <!-- <a href="#" onclick="navigateToQuickPurchase()">Quick Purchase</a> -->
+        <a href="#" onclick="navigateToPanchang()">Panchang</a>
+        <a href="#" onclick="navigateToSetting()">Settings</a>
+      </nav>
     </div>
 
-    <!-- branding section  -->
-    <section class="w-full">
-      <div class="swiper" data-aos="fade-up" data-aos-duration="800">
-        <div class="swiper-wrapper">
-          <!-- Slide 1 -->
-          <div class="swiper-slide">
-            <img
-              src="assets/banner.jpg"
-              alt="Branding Banner 1"
-              class="w-full h-[230px] md:h-[400px] lg:h-[80vh] object-fill"
-            />
-          </div>
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-40 hidden"></div>
+  </div>
 
-          <!-- Slide 2 -->
-          <div class="swiper-slide">
-            <img
-              src="assets/banner2.jpg"
-              alt="Branding Banner 2"
-              class="w-full h-[230px] md:h-[400px] lg:h-[80vh] object-cover"
-            />
-          </div>
-
-          <!-- Slide 3 -->
-          <div class="swiper-slide">
-            <img
-              src="assets/banner3.jpg"
-              alt="Branding Banner 3"
-              class="w-full h-[230px] md:h-[400px] lg:h-[80vh] object-cover"
-            />
-          </div>
-          <!-- Slide 4 -->
-          <div class="swiper-slide">
-            <img
-              src="assets/banner4.jpg"
-              alt="Branding Banner 3"
-              class="w-full h-[230px] md:h-[400px] lg:h-[80vh] object-cover"
-            />
-          </div>
+  <!-- branding section  -->
+  <section class="w-full">
+    <div class="swiper" data-aos="fade-up" data-aos-duration="800">
+      <div class="swiper-wrapper">
+        <!-- Slide 1 -->
+        <div class="swiper-slide">
+          <img src="assets/banner.jpg" alt="Branding Banner 1"
+            class="w-full h-[230px] md:h-[80vh] lg:h-[100vh] object-cover" />
         </div>
 
-        <!-- Navigation Buttons -->
-        <div
-          class="hidden md:flex swiper-button-prev absolute top-1/2 -translate-y-1/2 left-4 z-10 w-10 h-10 bg-black/40 text-white rounded-full items-center justify-center hover:bg-black/70 transition"
-        ></div>
+        <!-- Slide 2 -->
+        <div class="swiper-slide">
+          <img src="assets/banner2.jpg" alt="Branding Banner 2"
+            class="w-full h-[230px] md:h-[80vh] lg:h-[100vh] object-cover" />
+        </div>
 
-        <div
-          class="hidden md:flex swiper-button-next absolute top-1/2 -translate-y-1/2 right-4 z-10 w-10 h-10 bg-black/40 text-white rounded-full items-center justify-center hover:bg-black/70 transition"
-        ></div>
-
-        <!-- Pagination -->
-        <div class="swiper-pagination"></div>
+        <!-- Slide 3 -->
+        <div class="swiper-slide">
+          <img src="assets/banner3.jpg" alt="Branding Banner 3"
+            class="w-full h-[230px] md:h-[80vh] lg:h-[100vh] object-cover" />
+        </div>
+        <!-- Slide 4 -->
+        <div class="swiper-slide">
+          <img src="assets/banner4.jpg" alt="Branding Banner 3"
+            class="w-full h-[230px] md:h-[80vh] lg:h-[100vh] object-cover" />
+        </div>
       </div>
-    </section>
 
-    <!-- about  -->
-    <section class="bg-white py-10 px-4 md:px-8">
+      <!-- Navigation Buttons -->
       <div
-        class="max-w-4xl mx-auto text-center"
-        data-aos="fade-up"
-        data-aos-duration="1200"
-      >
-        <h2
-          class="text-3xl md:text-4xl font-bold text-gray-800 mb-4"
-          id="heading"
-        >
-          About Alankar Jewellers?
-        </h2>
-        <p class="text-lg text-gray-600 leading-relaxed" id="para">
-          Nestled in the enchanting city of Udaipur, Alankar Jewellers is more
-          than just a name, it’s a heartfelt celebration of timeless artistry.
-          Every piece of our exquisite Kundan, Polki, and handcrafted heritage
-          jewelry carries the whispers of royal tales, crafted with love and
-          passion to honor tradition while embracing the dreams of the modern
-          wearer. With Alankar, you don’t just wear jewelry; you wear a legacy
-          full of emotions, memories, and stories waiting to be passed down
-          through generations.
-        </p>
+        class="hidden md:flex swiper-button-prev absolute top-1/2 -translate-y-1/2 left-4 z-10 w-10 h-10 bg-black/40 text-white rounded-full items-center justify-center hover:bg-black/70 transition">
       </div>
-    </section>
 
-    <!-- Service  -->
-    <section class="py-10 px-4" id="para">
       <div
-        id="tabsContainer"
-        class="max-w-6xl mx-auto grid grid-cols-3 sm:grid-cols-3 md:grid-cols-6 lg:grid-cols-6 gap-8 justify-items-center"
-      >
-        <!-- Tab 1 -->
-        <div
-          onclick="navigateToScheme()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="0"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/10150/10150740.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Scheme</span>
-        </div>
+        class="hidden md:flex swiper-button-next absolute top-1/2 -translate-y-1/2 right-4 z-10 w-10 h-10 bg-black/40 text-white rounded-full items-center justify-center hover:bg-black/70 transition">
+      </div>
 
-        <!-- Tab 2 -->
-        <div
-          onclick="navigateToBankDetails()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="100"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/522/522554.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Bank</span>
-        </div>
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
 
-        <!-- Tab 3 -->
-        <div
-          onclick="navigateToKyc()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="200"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/18282/18282110.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">KYC</span>
-        </div>
+  <!-- about  -->
+  <section class="bg-white py-10 px-4 md:px-8">
+    <div class="max-w-4xl mx-auto text-center" data-aos="fade-up" data-aos-duration="1200">
+      <h2 class="text-3xl md:text-4xl font-bold text-[#701e3e] mb-4" id="heading">
+        Our Legacy: A Story Woven in Gold
+      </h2>
+      <p class="text-lg text-gray-600 leading-relaxed" id="para">
+        The timeless legacy of elegance, trust, and authenticity stands as the core of Alankar Jewellers Udaipur. Amidst
+        the growing competition in the market, we continue to uphold our roots with the unwavering support of our
+        pillars: quality craftsmanship, customer trust, and transparency. Alankar Jewellers has earned the distinction
+        of being the preferred choice for every special moment, from everyday wear to the most intricately designed
+        pieces for the most significant milestones of your life. With a reputation built over the years, Alankar
+        Jewellers remains a symbol of excellence, making us the most cherished brand in Udaipur and beyond.
+      </p>
+    </div>
+  </section>
 
-        <!-- Tab 4 -->
-        <div
-          onclick="navigateToRate()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="300"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/592/592015.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Rate</span>
+  <!-- Service  -->
+  <section class="py-10 px-4" id="para">
+    <div id="tabsContainer"
+      class="max-w-6xl mx-auto grid grid-cols-3 sm:grid-cols-3 md:grid-cols-6 lg:grid-cols-6 gap-8 justify-items-center">
+      <!-- Tab 1 -->
+      <div onclick="navigateToScheme()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="0">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/10150/10150740.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Scheme</span>
+      </div>
 
-        <!-- Tab 5 -->
-        <div
-          onclick="navigateSchemeRecords()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="400"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/2910/2910768.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Records</span>
+      <!-- Tab 2 -->
+      <div onclick="navigateToBankDetails()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="100">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/522/522554.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Bank</span>
+      </div>
 
-        <!-- Tab 6 -->
-        <div
-          onclick="navigateToCustomerCard()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="500"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/3037/3037255.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Card</span>
+      <!-- Tab 3 -->
+      <div onclick="navigateToKyc()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="200">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/18282/18282110.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">KYC</span>
+      </div>
 
-        <!-- Tab 7 -->
-        <div
-          onclick="navigateTransactionHistory()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="600"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/3503/3503786.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">History</span>
+      <!-- Tab 4 -->
+      <div onclick="navigateToRate()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="300">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/592/592015.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Rate</span>
+      </div>
 
-        <!-- Tab 8 -->
-        <div
-          onclick="navigateToMyOrder()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="700"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/10597/10597732.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Order</span>
+      <!-- Tab 5 -->
+      <div onclick="navigateSchemeRecords()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="400">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/2910/2910768.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Records</span>
+      </div>
 
-        <!-- Tab 9 -->
-        <div
-          onclick="navigateToUserProfile()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="800"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/1946/1946429.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Profile</span>
+      <!-- Tab 6 -->
+      <div onclick="navigateToCustomerCard()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="500">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/3037/3037255.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Card</span>
+      </div>
 
-        <!-- Tab 10 -->
-        <div
-          onclick="navigateToDigitalGold()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="900"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/1473/1473430.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Gold</span>
+      <!-- Tab 7 -->
+      <div onclick="navigateTransactionHistory()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="600">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/3503/3503786.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">History</span>
+      </div>
 
-        <!-- Tab 11 -->
-        <div
-          onclick="navigateToPanchang()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="1000"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/3013/3013143.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Panchang</span>
+      <!-- Tab 8 -->
+      <div onclick="navigateToMyOrder()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="700">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/10597/10597732.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Order</span>
+      </div>
 
-        <!-- Tab 12 -->
-        <!-- <div
+      <!-- Tab 9 -->
+      <div onclick="navigateToUserProfile()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="800">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/1946/1946429.png" class="w-10 h-10 invert" />
+        </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Profile</span>
+      </div>
+
+      <!-- Tab 10 -->
+      <div onclick="navigateToDigitalGold()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="900">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/1473/1473430.png" class="w-10 h-10 invert" />
+        </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Gold</span>
+      </div>
+
+      <!-- Tab 11 -->
+      <div onclick="navigateToPanchang()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="1000">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/3013/3013143.png" class="w-10 h-10 invert" />
+        </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Panchang</span>
+      </div>
+
+      <!-- Tab 12 -->
+      <!-- <div
           onclick="navigateToCatalogues()"
           class="cursor-pointer flex flex-col items-center"
           data-aos="fade-up"
           data-aos-delay="1100"
         >
           <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
+            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle"
           >
             <img
               src="https://cdn-icons-png.flaticon.com/128/29/29341.png"
@@ -440,15 +295,15 @@
           >
         </div> -->
 
-        <!-- Tab 13 -->
-        <!-- <div
+      <!-- Tab 13 -->
+      <!-- <div
           onclick="navigateToQuickPurchase()"
           class="cursor-pointer flex flex-col items-center"
           data-aos="fade-up"
           data-aos-delay="1200"
         >
           <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
+            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle"
           >
             <img
               src="https://cdn-icons-png.flaticon.com/128/1019/1019709.png"
@@ -460,201 +315,174 @@
           >
         </div> -->
 
-        <!-- Tab 14 -->
-        <div
-          onclick="navigateToSetting()"
-          class="cursor-pointer flex flex-col items-center"
-          data-aos="fade-up"
-          data-aos-delay="1300"
-        >
-          <div
-            class="w-16 h-16 rounded-full flex items-center justify-center bg-[#8B2D3A] diamond-circle"
-          >
-            <img
-              src="https://cdn-icons-png.flaticon.com/128/2099/2099058.png"
-              class="w-10 h-10 invert"
-            />
-          </div>
-          <span class="mt-3 text-lg font-semibold text-gray-800">Settings</span>
+      <!-- Tab 14 -->
+      <div onclick="navigateToSetting()" class="cursor-pointer flex flex-col items-center" data-aos="fade-up"
+        data-aos-delay="1300">
+        <div class="w-16 h-16 rounded-full flex items-center justify-center bg-[#701e3e] diamond-circle">
+          <img src="https://cdn-icons-png.flaticon.com/128/2099/2099058.png" class="w-10 h-10 invert" />
         </div>
+        <span class="mt-3 text-lg font-semibold text-gray-800">Settings</span>
       </div>
+    </div>
 
-      <!-- Show More Button (mobile only) -->
-      <div id="showMoreBtn" class="mt-4 text-center md:hidden">
-        <button
-          class="flex flex-col items-center mx-auto text-[#8B2D3A] font-semibold text-lg"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            class="h-8 w-8 mt-1"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M19 9l-7 7-7-7"
-            />
-          </svg>
-          Show More
-        </button>
-      </div>
-    </section>
-    <!-- about us  -->
-    <section class="bg-white py-4 px-4 md:px-8">
-      <div class="max-w-5xl mx-auto space-y-12">
-        <!-- Story -->
-        <div data-aos="fade-up" data-aos-duration="1000">
-          <h2
-            class="text-2xl md:text-4xl font-bold text-gray-800 mb-4 text-center"
-            id="heading"
-          >
-            Discover the Story Behind ALANKAR JEWELLERS
-          </h2>
-          <p class="text-lg text-gray-600 leading-relaxed" id="para">
-            The story of Alankar Jewellers is much more than just a
-            business—it’s a journey woven with passion, tradition, and an
-            unshakable commitment to purity and excellence. It all began in
-            1980, in the timeless city of Udaipur. What started as a humble
-            dream by Late Shri Manoharlal Ji Agarwal was fueled by a desire to
-            craft jewelry that isn’t just beautiful but tells a story of love,
-            heritage, and devotion. Under the leadership of Shri Ramesh Ji
-            Agarwal, along with Shri Sunil Ji Agarwal and Shri Rajesh Ji
-            Agarwal, the family blends tradition with innovation, ensuring
-            Alankar remains a symbol of purity, transparency, and trust.
-          </p>
-          <p
+    <!-- Show More Button (mobile only) -->
+    <div id="showMoreBtn" class="mt-4 text-center md:hidden">
+      <button class="flex flex-col items-center mx-auto text-[#8B2D3A] font-semibold text-lg">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 mt-1" fill="none" viewBox="0 0 24 24"
+          stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+        </svg>
+        Show More
+      </button>
+    </div>
+  </section>
+  <!-- about us  -->
+  <section class="bg-white py-4 px-4 md:px-8">
+    <div class="max-w-5xl mx-auto space-y-12">
+      <!-- Story -->
+      <div data-aos="fade-up" data-aos-duration="1000">
+        <h2 class="text-2xl md:text-4xl font-bold text-[#701e3e] mb-4 text-center" id="heading">
+          It all began in 1951...
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed" id="para">
+          In the narrow lanes of Udaipur, where tradition whispers through every stone and the scent of sandalwood
+          lingers in the air, a young man named Shri Ramchandra Sarraf started something quietly beautiful. With hands
+          skilled in heritage craftsmanship and a heart full of devotion, he began creating jewelry, not for showrooms,
+          but for people. For brides, for families, for stories. Each piece he made carried not just gold, but emotion.
+        </p>
+        <!-- <p
             class="text-lg text-gray-600 leading-relaxed mt-4 text-center font-semibold"
             id="para"
           >
             Alankar Jewellers — where tradition meets innovation, and every
             piece tells a story worth passing on.
-          </p>
-        </div>
-
-        <!-- Mission -->
-        <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
-          <h2
-            class="text-2xl md:text-3xl font-bold text-gray-800 mb-4 text-center"
-            id="heading"
-          >
-            Mission
-          </h2>
-          <p
-            class="text-lg text-gray-600 leading-relaxed text-center"
-            id="para"
-          >
-            Ever seen a bride tear up as her mother clasps an old Kundan
-            necklace around her neck? That’s the moment we live for. At Alankar,
-            we don’t just make jewelry—we craft emotions. Every piece is a
-            tribute to heritage, family, and love passed down through
-            generations. Gold isn’t just metal, it’s memories, traditions, and
-            blessings, melted into form.
-          </p>
-        </div>
-
-        <!-- Vision -->
-        <div
-          class="pb-20"
-          data-aos="fade-up"
-          data-aos-duration="1000"
-          data-aos-delay="300"
-        >
-          <h2
-            class="text-2xl md:text-3xl font-bold text-gray-800 mb-4 text-center"
-            id="heading"
-          >
-            Vision
-          </h2>
-          <p
-            class="text-lg text-gray-600 leading-relaxed text-center"
-            id="para"
-          >
-            We envision Alankar as a bridge between generations, rituals, and
-            modern elegance. Whether it’s a diamond ring for your engagement or
-            a Kundan haar for your daughter’s wedding, our dream is to be the
-            name your family trusts—time after time.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- footer  -->
-    <footer
-      class="bg-[#F8E5CD] px-4 py-8 mx-auto"
-      data-aos="fade-up"
-      data-aos-duration="1000"
-    >
-      <!-- Logo -->
-      <div class="flex justify-center mb-6">
-        <img
-          src="assets/logo.jpg"
-          alt="alankarjewellersudaipur Logo"
-          class="w-72 md:w-96"
-        />
+          </p> -->
       </div>
 
-      <!-- Address Info -->
-      <div class="text-center mb-6">
-        <h3 class="font-semibold text-2xl py-2 text-[#701E3E]">ADDRESS</h3>
-        <p class="mt-1 text-lg text-[#5C5C5C] font-semibold">
-          <a href="#" class="hover:underline font-muli text-lg">
-            8th St, Hajareshwar Colony,<br />
-            Udaipur, Rajasthan 313001
-          </a>
+      <!-- Mission -->
+      <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+        <h2 class="text-2xl md:text-4xl font-bold text-[#701e3e] mb-4 text-center" id="heading">
+          1980 – A Dream Finds a Name
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed text-center" id="para">
+          The work spoke for itself. Word spread, and love for his craft grew. That’s when Alankar Jewellers was born.
+          With a simple promise to offer jewelry that felt personal, pure, and timeless. Not mass-produced, but
+          handcrafted. Not flashy, but full of soul. Slowly, families began to trust us with their milestones.
+          Engagements. Weddings. Anniversaries. It wasn’t just a store anymore. It was becoming part of their legacy.
         </p>
       </div>
 
-      <!-- Contact Info -->
-      <div class="flex flex-col items-center gap-2 text-center">
-        <p class="text-lg text-[#5C5C5C] font-semibold">
-          Contact: +91 0294 252 3867
-        </p>
-        <p class="text-lg text-[#5C5C5C] font-semibold">
-          Email: email@email.com
+      <!-- 1995 -->
+      <div class="pb-8" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+        <h2 class="text-2xl md:text-4xl font-bold text-[#701e3e] mb-4 text-center" id="heading">
+          1995 – A Son Steps In, A Legacy Grows
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed text-center" id="para">
+          As the years passed, Mr Mohan Makhija & Mr Suresh Makhija stepped in to carry the torch. He didn’t just
+          inherit a business, he inherited a purpose. To hold onto everything that made Alankar special, while building
+          something even more meaningful. Under his gentle guidance, the store expanded, the designs grew richer, and
+          the love from the people only deepened.
+
+
         </p>
       </div>
-    </footer>
 
-    <!-- Back to Top Button with Inner Border -->
-    <button
-      id="backToTopBtn"
-      class="hidden fixed bottom-6 right-6 z-50 bg-[#701E3E] text-white p-3 rounded-full shadow-lg transition-opacity duration-300 ring-inset ring-2 ring-yellow-600"
-    >
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        fill="none"
-        viewBox="0 0 24 24"
-        stroke-width="1.5"
-        stroke="currentColor"
-        class="size-6 font-bold"
-      >
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="m4.5 18.75 7.5-7.5 7.5 7.5"
-        />
-        <path
-          stroke-linecap="round"
-          stroke-linejoin="round"
-          d="m4.5 12.75 7.5-7.5 7.5 7.5"
-        />
-      </svg>
-    </button>
 
-    <!-- Swiper JS -->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      <!-- 2009 -->
+      <div class="pb-8" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+        <h2 class="text-2xl md:text-4xl font-bold text-[#701e3e] mb-4 text-center" id="heading">
+          2009 – The Next Generation, The Same Heart
+        </h2>
+        <p class="text-lg text-gray-600 leading-relaxed text-center" id="para">
+          The timeless legacy of elegance, trust, and authenticity stands as the core of Alankar Jewellers Udaipur.
+          Amidst the growing competition in the market, we continue to uphold our roots with the unwavering support of
+          our pillars: quality craftsmanship, customer trust, and transparency. Alankar Jewellers has earned the
+          distinction of being the preferred choice for every special moment, from everyday wear to the most intricately
+          designed pieces for the most significant milestones of your life. With a reputation built over years, Alankar
+          Jewellers remains a symbol of excellence, making us the most cherished brand in Udaipur and beyond.
 
-    <!-- AOS JS -->
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-    <script src="script.js"></script>
-    <script>
-      AOS.init({
-        once: false,
-        duration: 1000,
-      });
-    </script>
-  </body>
+
+
+
+        </p>
+      </div>
+
+
+      <!-- 2016 -->
+      <div class="pb-8" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+
+        <h1 class="text-3xl md:text-4xl font-bold text-[#701e3e] mb-4 text-center !mb-10" id="heading">
+          Today – Still a Part of Your Stories
+        </h1>
+        <h2 class="text-xl md:text-3xl font-bold text-[#701e3e] mb-4 text-center" id="heading">
+          2016 – Shifted to the heart of the city
+        </h2>
+
+
+        <p class="text-lg text-gray-600 leading-relaxed text-center" id="para">
+          Today, Alankar isn’t just a name you find on a shopboard. It’s the place where a father quietly picks out
+          bangles for his daughter. Where generations come together to relive old memories and create new ones. It’s
+          where jewelry is chosen not just for how it looks, but for how it feels warm, familiar, and eternal.
+
+
+
+
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer  -->
+  <footer class="bg-[#F8E5CD] px-4 py-8 mx-auto" data-aos="fade-up" data-aos-duration="1000">
+    <!-- Logo -->
+    <div class="flex justify-center mb-6">
+      <img src="assets/logo.jpg" alt="alankarjewellersudaipur Logo" class="w-72 md:w-96" />
+    </div>
+
+    <!-- Address Info -->
+    <div class="text-center mb-6">
+      <h3 class="font-semibold text-2xl py-2 text-[#701e3e]">ADDRESS</h3>
+      <p class="mt-1 text-lg text-[#5C5C5C] font-semibold">
+        <a href="#" class="hover:underline font-muli text-lg">
+          8th St, Hajareshwar Colony,<br />
+          Udaipur, Rajasthan 313001
+        </a>
+      </p>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="flex flex-col items-center gap-2 text-center">
+      <p class="text-lg text-[#5C5C5C] font-semibold">
+        Contact: +91 0294 252 3867
+      </p>
+      <p class="text-lg text-[#5C5C5C] font-semibold">
+        Email: email@email.com
+      </p>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button with Inner Border -->
+  <button id="backToTopBtn"
+    class="hidden fixed bottom-6 right-6 z-50 bg-[#701E3E] text-white p-3 rounded-full shadow-lg transition-opacity duration-300 ring-inset ring-2 ring-yellow-600">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"
+      class="size-6 font-bold">
+      <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 18.75 7.5-7.5 7.5 7.5" />
+      <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 7.5-7.5 7.5 7.5" />
+    </svg>
+  </button>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- AOS JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+  <script>
+    AOS.init({
+      once: false,
+      duration: 1000,
+    });
+  </script>
+</body>
+
 </html>
