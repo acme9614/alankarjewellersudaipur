@@ -94,6 +94,11 @@ function navigateToHomePage() {
   Toaster.postMessage("navigateToHomePage");
 }
 
+function navigateToARVirtualTryOn() {
+  Toaster.postMessage("navigateToARVirtualTryOn");
+}
+
+
 
  const swiper = new Swiper('.swiper', {
     loop: true,
